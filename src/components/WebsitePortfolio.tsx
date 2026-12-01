@@ -476,45 +476,6 @@ export const PORTFOLIO_SITES: WebsiteProject[] = [
     }
   },
   {
-    id: "voldog-gear",
-    title: "Voldog",
-    client: "Voldog (Designer Canine Lifestyle, Barcelona)",
-    category: "E-Commerce",
-    tagline: "Contemporary Designer Dog Gear & Luxury Canine Lifestyle Brand",
-    description: "Sleek European canine lifestyle storefront featuring minimalist waterproof collars, ergonomic leashes, dynamic breed sizing calculators, and smooth 60 FPS interactive motion previews.",
-    speedScore: 98,
-    loadTime: "0.37s",
-    conversionBoost: "+190% Engagement",
-    techStack: ["Shopify Plus", "Headless React", "Motion Video Previews", "Tailwind CSS", "Multi-Currency"],
-    role: "Lead Frontend Engineer",
-    year: "2025",
-    liveUrl: "https://voldog.com/",
-    image: "/websites-fast/voldog-gear.webp",
-    fallbackImage: "/websites-portfolio/voldog-thumb.webp",
-    videoPreview: "/websites-portfolio/voldog.mp4",
-    isAnimatedSite: true,
-    bgGradient: "from-teal-950 via-zinc-900 to-zinc-950",
-    primaryColor: "#14b8a6",
-    features: [
-      "Dynamic interactive canine gear video showcase with 60 FPS fluid hover playback",
-      "Interactive breed-specific size and weight recommendation calculator",
-      "Global multi-currency switcher with localized duty and tax estimation",
-      "Minimalist European editorial visual design with sub-second page loads"
-    ],
-    caseStudy: {
-      challenge: "Boutique luxury pet accessories manufacturer required an aesthetic, ultra-clean web platform to elevate brand prestige and expand European distribution.",
-      solution: "Engineered a high-fashion editorial e-commerce experience with interactive motion product showcases and smart sizing assistants.",
-      impact: "Increased international session engagement by 190%, achieved a 98/100 Core Web Vitals score, and reduced size-related returns by 45%."
-    },
-    mockup: {
-      heroTitle: "Contemporary Gear for Design-Conscious Dogs",
-      heroSubtitle: "Minimalist Leashes • Ergonomic Collars • Waterproof Biothane",
-      stat1: "98/100 Core Web Vitals",
-      stat2: "0.37s Fast Render",
-      badgeText: "Luxury Canine Design"
-    }
-  },
-  {
     id: "carnilove",
     title: "Carnilove",
     client: "Carnilove (Holistic Pet Nutrition · UK & EU)",
@@ -706,43 +667,6 @@ export const PORTFOLIO_SITES: WebsiteProject[] = [
     }
   },
   {
-    id: "blockd-security",
-    title: "Blockd Protocol",
-    client: "Blockd Cybersecurity Inc.",
-    category: "Corporate & B2B",
-    tagline: "Enterprise Decentralized Cybersecurity & Threat Analytics",
-    description: "Enterprise SaaS portal and cybersecurity platform showcasing real-time automated audit feeds, threat analytics, B2B tier onboarding, and high-security compliance integrations.",
-    speedScore: 97,
-    loadTime: "0.42s",
-    conversionBoost: "+125% Enterprise Leads",
-    techStack: ["Corporate & B2B", "React / Next.js", "Tailwind CSS", "REST API", "Cybersecurity Schema"],
-    role: "Senior Full-Stack Developer",
-    year: "2025",
-    liveUrl: "https://blockd.io/",
-    image: "/websites-fast/blockd-security.webp",
-    fallbackImage: "/Websites Portfolio/blockd.webp",
-    bgGradient: "from-indigo-950 via-zinc-900 to-zinc-950",
-    primaryColor: "#6366f1",
-    features: [
-      "Live automated security audit status feed with WebSockets telemetry",
-      "B2B corporate contract estimator and interactive tier configurator",
-      "Dark-mode high-contrast UI tailored for cybersecurity operations centers",
-      "Sub-second global TTFB backed by edge caching and API optimization"
-    ],
-    caseStudy: {
-      challenge: "Cybersecurity firm required an authoritative, high-speed web application to demonstrate real-time vulnerability scan metrics to enterprise buyers.",
-      solution: "Built a custom REST API dashboard with real-time status feeds and optimized corporate landing pages.",
-      impact: "Grew qualified enterprise demo requests by 125% and established strong market credibility."
-    },
-    mockup: {
-      heroTitle: "Enterprise Decentralized Threat Defense",
-      heroSubtitle: "Real-Time Vulnerability Auditing • Zero-Trust Compliance",
-      stat1: "97/100 Speed Index",
-      stat2: "0.42s Global TTFB",
-      badgeText: "SOC2 Type II Compliant"
-    }
-  },
-  {
     id: "toynk-collectibles",
     title: "Toynk Pop Culture",
     client: "Toynk Toys & Collectibles",
@@ -780,43 +704,6 @@ export const PORTFOLIO_SITES: WebsiteProject[] = [
     }
   },
   {
-    id: "detach-apparel",
-    title: "Detach Technical Gear",
-    client: "Detach Apparel Co.",
-    category: "E-Commerce",
-    tagline: "Performance Technical Outdoor Apparel & Streetwear Store",
-    description: "Minimalist high-converting streetwear e-commerce platform with interactive product sizing tools, instant AJAX cart drawer, and dynamic lookbook integrations.",
-    speedScore: 98,
-    loadTime: "0.38s",
-    conversionBoost: "+130% Mobile Sales",
-    techStack: ["WooCommerce Enterprise", "Custom PHP Hooks", "AJAX Cart Engine", "Tailwind CSS", "Canva Assets"],
-    role: "Lead E-Commerce Engineer",
-    year: "2025",
-    liveUrl: "https://detach.co/",
-    image: "/websites-fast/detach-apparel.webp",
-    fallbackImage: "/Websites Portfolio/Detach.webp",
-    bgGradient: "from-emerald-950 via-zinc-900 to-zinc-950",
-    primaryColor: "#10b981",
-    features: [
-      "Interactive 3D lookbook video gallery with instant product tagging",
-      "Sub-second AJAX slide-out cart drawer with free-shipping progress meter",
-      "Smart fit calculator reducing sizing returns by 40%",
-      "Ultra-fast mobile navigation and checkout optimization"
-    ],
-    caseStudy: {
-      challenge: "Technical apparel brand needed a clean, fast mobile shopping experience to convert social traffic into immediate sales.",
-      solution: "Built custom AJAX cart modules, optimized mobile tap targets, and streamlined checkout fields.",
-      impact: "Increased mobile e-commerce revenue by 130% with a 0.38s page render speed."
-    },
-    mockup: {
-      heroTitle: "Modular Technical Outdoor Gear",
-      heroSubtitle: "Weatherproof Textiles • Engineered for Movement • Free Shipping",
-      stat1: "0.38s Mobile Load",
-      stat2: "+130% Mobile Rev",
-      badgeText: "Performance Gear Store"
-    }
-  },
-  {
     id: "watchguys",
     title: "WatchGuys Luxury Watches",
     client: "WatchGuys Downtown LA",
@@ -851,43 +738,6 @@ export const PORTFOLIO_SITES: WebsiteProject[] = [
       stat1: "$50M+ Annual Volume",
       stat2: "0.35s Render Speed",
       badgeText: "America's #1 Watch Buyer"
-    }
-  },
-  {
-    id: "purepush-nutrition",
-    title: "PurePush Performance",
-    client: "PurePush Labs",
-    category: "E-Commerce",
-    tagline: "Clean Performance Supplements & Wellness Subscriptions",
-    description: "Direct-to-consumer nutrition store featuring interactive supplement bundle builders, automated monthly replenishment, lab test documentation vaults, and rapid checkout.",
-    speedScore: 99,
-    loadTime: "0.35s",
-    conversionBoost: "+150% Recurring Orders",
-    techStack: ["WooCommerce Subscriptions", "Bundle Builder", "Speed Optimization", "PHP 8.2", "Custom UI"],
-    role: "Full-Stack Web Architect",
-    year: "2025",
-    liveUrl: "https://purepush.com/",
-    image: "/websites-fast/purepush-nutrition.webp",
-    fallbackImage: "/Websites Portfolio/purepush.webp",
-    bgGradient: "from-sky-950 via-zinc-900 to-zinc-950",
-    primaryColor: "#0284c7",
-    features: [
-      "Custom 3-step supplement stacks bundle builder with dynamic savings",
-      "Automated subscription engine with customer self-management portal",
-      "Third-party lab test verification search by lot batch number",
-      "Sub-second TTFB backed by edge CDN caching and database tuning"
-    ],
-    caseStudy: {
-      challenge: "Sports nutrition brand wanted to increase customer lifetime value through custom subscription bundles.",
-      solution: "Engineered an interactive bundle builder with custom WooCommerce subscription discount rules.",
-      impact: "Grew recurring monthly subscription revenue by 150% with sub-0.35s load times."
-    },
-    mockup: {
-      heroTitle: "Science-Backed Athletic Performance",
-      heroSubtitle: "Zero Fillers • 100% Lab Tested • Automated Monthly Subscriptions",
-      stat1: "99/100 Core Web Vitals",
-      stat2: "+150% Subscriptions",
-      badgeText: "NSF Certified for Sport"
     }
   },
   {
@@ -1162,7 +1012,7 @@ export const PORTFOLIO_SITES: WebsiteProject[] = [
     techStack: ["Next.js / React", "Lenis Smooth Scroll", "Tailwind CSS", "TypeScript", "Headless CMS"],
     role: "Lead Creative Developer",
     year: "2025",
-    liveUrl: "http://atomato.co/",
+    liveUrl: "https://www.atomato.co/",
     image: "/websites-fast/atomato-studio.webp",
     fallbackImage: "/websites-portfolio/atomato.png",
     bgGradient: "from-zinc-900 via-zinc-900 to-zinc-950",
@@ -1371,7 +1221,7 @@ function VideoCardPreview({ videoSrc, posterSrc, alt, playOnlyOnHover = false }:
             }
           }}
           aria-label={alt}
-          className={`absolute inset-0 w-full h-full object-contain object-center transition-opacity duration-300 ${
+          className={`pointer-events-none absolute inset-0 w-full h-full object-contain object-center transition-opacity duration-300 ${
             isVideoReady ? "opacity-100" : "opacity-0"
           }`}
         />
@@ -1413,15 +1263,16 @@ export function WebsitePortfolio({
   const featuredSites = PORTFOLIO_SITES.filter((site) => site.isAnimatedSite);
   const [spotlightIndex, setSpotlightIndex] = useState<number>(0);
   const [isAutoCycling, setIsAutoCycling] = useState<boolean>(true);
+  const [isSpotlightPaused, setIsSpotlightPaused] = useState<boolean>(false);
   const currentSpotlight = featuredSites[spotlightIndex] || PORTFOLIO_SITES[0];
 
   useEffect(() => {
-    if (!isAutoCycling) return;
+    if (!isAutoCycling || isSpotlightPaused) return;
     const timer = window.setInterval(() => {
       setSpotlightIndex((prev) => (prev + 1) % featuredSites.length);
     }, 5200);
     return () => window.clearInterval(timer);
-  }, [isAutoCycling, featuredSites.length, spotlightIndex]);
+  }, [isAutoCycling, isSpotlightPaused, featuredSites.length, spotlightIndex]);
 
   const selectSpotlightProject = (idx: number) => {
     setSpotlightIndex(idx);
@@ -1442,7 +1293,7 @@ export function WebsitePortfolio({
     const matchesCategory =
       currentCategory === "All" ||
       project.category === currentCategory ||
-      (currentCategory === "Tech & Web3" && (project.id === "blockd-security" || project.id === "slamables-collectibles")) ||
+      (currentCategory === "Tech & Web3" && project.id === "slamables-collectibles") ||
       (currentCategory === "Healthcare" && (project.id === "lux-compounds" || project.id === "adora-skincare"));
     const matchesSearch =
       project.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -1476,7 +1327,7 @@ export function WebsitePortfolio({
         </h2>
 
         <p className="text-sm sm:text-base text-purple-100/85 max-w-2xl mx-auto leading-relaxed">
-          Every build pairs custom visual identity with sub-second engineering. Hover any preview to open that live website, or pick any site gliding behind to inspect it.
+          Every build pairs custom visual identity with sub-second engineering. Click the laptop screen or visit link below to open any live site in one click, or pick a gliding card to preview it.
         </p>
       </motion.div>
 
@@ -1567,6 +1418,10 @@ export function WebsitePortfolio({
               target="_blank"
               rel="noopener noreferrer"
               data-cursor="visit"
+              onMouseEnter={() => setIsSpotlightPaused(true)}
+              onMouseLeave={() => setIsSpotlightPaused(false)}
+              onFocus={() => setIsSpotlightPaused(true)}
+              onBlur={() => setIsSpotlightPaused(false)}
               title={`Open ${currentSpotlight.title} live website`}
               className="group/screen block aspect-[16/9] w-full bg-[#07030e] relative overflow-hidden cursor-pointer"
             >
@@ -1836,23 +1691,23 @@ export function WebsitePortfolio({
           {/* PROJECTS GRID */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {displayedProjects.map((project, idx) => (
-              <motion.div
+              <motion.a
                 key={project.id}
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="visit"
+                title={`Open ${project.title} live website (${project.liveUrl})`}
                 initial={{ opacity: 0, y: 16 }}
                 {...(idx < 6
                   ? { animate: { opacity: 1, y: 0 } }
                   : { whileInView: { opacity: 1, y: 0 }, viewport: { once: true, amount: "some" } })}
                 transition={{ duration: 0.38, delay: (idx % 3) * 0.04, ease: [0.16, 1, 0.3, 1] }}
-                className="bg-[#120a22] border border-purple-900/40 hover:border-purple-500/70 rounded-2xl transition-all duration-200 flex flex-col justify-between group overflow-hidden shadow-[0_8px_24px_rgba(0,0,0,0.35)] hover:shadow-[0_14px_34px_rgba(135,80,247,0.18)]"
+                className="bg-[#120a22] border border-purple-900/40 hover:border-purple-500/70 rounded-2xl transition-all duration-200 flex flex-col justify-between group overflow-hidden shadow-[0_8px_24px_rgba(0,0,0,0.35)] hover:shadow-[0_14px_34px_rgba(135,80,247,0.18)] cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c084fc]"
               >
                 <div>
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-cursor="visit"
-                    className="flex flex-col relative w-full aspect-[16/9.5] overflow-hidden bg-[#07030e] border-b border-purple-900/40 group/img cursor-pointer"
-                    title={`Open ${project.title} live website (${project.liveUrl})`}
+                  <div
+                    className="flex flex-col relative w-full aspect-[16/9.5] overflow-hidden bg-[#07030e] border-b border-purple-900/40 group/img"
                   >
                     <div className="w-full shrink-0 z-10 px-3 py-2 bg-[#07030e] border-b border-purple-900/40 flex items-center justify-between text-[10px] font-mono gap-2">
                       <div className="flex items-center gap-1.5 min-w-0 shrink">
@@ -1904,14 +1759,14 @@ export function WebsitePortfolio({
                           }}
                         />
                       )}
-                      <div className="pointer-events-none absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-[#07030e]/85 via-[#07030e]/30 to-transparent opacity-0 group-hover/img:opacity-100 transition-opacity duration-200 flex justify-end">
+                      <div className="pointer-events-none absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-[#07030e]/85 via-[#07030e]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex justify-end">
                         <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-[#120a22] font-bold text-[11px] shadow-lg">
                           <span>Open {project.title}</span>
                           <ExternalLink className="w-3 h-3" />
                         </span>
                       </div>
                     </div>
-                  </a>
+                  </div>
 
                   <div className="p-5 sm:p-6 space-y-3 text-left">
                     <div className="flex items-center flex-wrap gap-x-2 gap-y-1 text-[11px] font-semibold">
@@ -1921,18 +1776,10 @@ export function WebsitePortfolio({
                     </div>
 
                     <div>
-                      <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="group/title block"
-                        title={`Open ${project.title} live website (${project.liveUrl})`}
-                      >
-                        <h3 className="text-xl sm:text-2xl font-display font-black uppercase tracking-tight text-white group-hover/title:text-purple-300 transition-colors flex items-center justify-between gap-2">
-                          <span>{project.title}</span>
-                          <ArrowUpRight className="w-4 h-4 text-[#a855f7] opacity-80 group-hover/title:opacity-100 group-hover/title:translate-x-0.5 group-hover/title:-translate-y-0.5 transition-all shrink-0" />
-                        </h3>
-                      </a>
+                      <h3 className="text-xl sm:text-2xl font-display font-black uppercase tracking-tight text-white group-hover:text-purple-300 transition-colors flex items-center justify-between gap-2">
+                        <span>{project.title}</span>
+                        <ArrowUpRight className="w-4 h-4 text-[#a855f7] opacity-80 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
+                      </h3>
                       <p className="text-xs text-purple-200/80 font-medium line-clamp-1 mt-0.5">
                         {project.tagline}
                       </p>
@@ -1949,17 +1796,14 @@ export function WebsitePortfolio({
                 </div>
 
                 <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-0">
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full py-2.5 px-4 bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold tracking-wide transition-colors rounded-full flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap"
+                  <span
+                    className="w-full py-2.5 px-4 bg-gradient-to-r from-[#8750f7] to-purple-600 group-hover:from-purple-500 group-hover:to-[#8750f7] text-white text-xs font-bold tracking-wide transition-colors rounded-full flex items-center justify-center gap-1.5 whitespace-nowrap"
                   >
                     <span>Visit Live Site</span>
                     <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
+                  </span>
                 </div>
-              </motion.div>
+              </motion.a>
             ))}
           </div>
 

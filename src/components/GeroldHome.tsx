@@ -2459,11 +2459,11 @@ export function GeroldHome({
                     type="button"
                     onClick={() => navigateToPage("websites")}
                     className="group relative h-[155px] xs:h-[185px] sm:h-[250px] lg:h-[275px] rounded-t-xl sm:rounded-t-2xl overflow-hidden border border-b-0 border-white/20 bg-[#0d071d] shadow-[0_-12px_36px_rgba(7,3,14,0.55)] cursor-pointer transition-transform duration-300 hover:-translate-y-1.5"
-                    aria-label="Inspect Blockd security website build"
+                    aria-label="Inspect Dropship SaaS product intelligence website build"
                   >
                     <img
-                      src="/websites-fast/blockd-security.webp"
-                      alt="Blockd Cybersecurity Web Platform"
+                      src="/websites-fast/dropship-io.webp"
+                      alt="Dropship SaaS Product Intelligence Platform"
                       loading="lazy"
                       className="w-full h-full object-cover object-top"
                     />
@@ -2611,7 +2611,7 @@ export function GeroldHome({
                   </div>
 
                   <p className="text-base sm:text-lg text-purple-100/90 max-w-xl leading-relaxed">
-                    40+ curated brand identity systems, custom vector logomarks, 300 DPI retail packaging dielines, mobile UI kits, and campaign collateral — every piece designed to make brands unmistakable.
+                    Curated brand identity systems, custom digital illustrations, vector logomarks, 300 DPI retail packaging dielines, mobile UI kits, and campaign collateral — every piece crafted to stand out.
                   </p>
                 </motion.div>
 

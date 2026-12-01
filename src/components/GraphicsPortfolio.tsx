@@ -29,7 +29,7 @@ export interface GraphicItem {
   id: string;
   title: string;
   client: string;
-  category: "Logos & Marks" | "Brand Identity" | "Social Media Kits" | "Mobile App" | "Packaging & Print" | "Marketing Banners" | string;
+  category: "Illustrations" | "Logos & Marks" | "Brand Identity" | "Social Media Kits" | "Mobile App" | "Packaging & Print" | "Marketing Banners" | string;
   description: string;
   aspectRatio: "1:1" | "16:9" | "4:5" | "9:16";
   dimensions: string;
@@ -1899,6 +1899,406 @@ export const GRAPHIC_PROJECTS: GraphicItem[] = [
       ]
     },
     "designNotes": "Sleek mobile control center providing real-time operational insights and analytics."
+  },
+  {
+    id: "illustration-chibi-onesie-squad-01",
+    title: "Chibi Squad - Full-Body Character Lineup",
+    client: "Custom Character Commission",
+    category: "Illustrations",
+    tagline: "Stylized Cel-Shaded Chibi Mascots & Halftone Typography",
+    description: "Expressive five-character full-body chibi illustration featuring custom animal onesie costumes—unicorn, puppy, white tiger, monkey, and bear—paired with halftone purple editorial display lettering.",
+    aspectRatio: "16:9",
+    dimensions: "2855 x 1860 px",
+    palette: ["#8b5cf6", "#e9d5ff", "#a16207", "#1e1b4b"],
+    fonts: {
+      heading: "Halftone Display",
+      body: "Jost"
+    },
+    tools: ["Clip Studio Paint", "Adobe Photoshop", "Digital Lineart"],
+    imageUrl: "/graphics/illustrations/full-body-chibi-art-illustration.png",
+    featuredImgBg: "bg-gradient-to-br from-purple-950 via-violet-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB & CMYK Print",
+      resolution: "Ultra-HD 2855px Master",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Layered", "PNG Transparent", "Print Poster"]
+    },
+    designNotes: "Crisp cel-shaded ink linework with bespoke eye highlights, expressive poses, and custom halftone purple header framing."
+  },
+  {
+    id: "illustration-woodland-rangers-02",
+    title: "Woodland Guardians - Fantasy Duo Concept Art",
+    client: "Fantasy Novel & Game Concept",
+    category: "Illustrations",
+    tagline: "Atmospheric Medieval Forest Character Painting",
+    description: "Moody painterly concept piece depicting a young bow-wielding scout and seasoned bearded swordsman navigating a gnarled ancient woodland lit by drifting forest embers.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#1e291e", "#6b705c", "#a3b18a", "#d4a373"],
+    fonts: {
+      heading: "Cinzel",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Wacom Cintiq", "Custom Foliage Brushes"],
+    imageUrl: "/graphics/illustrations/18948dc74a9995569bd32bde654ba6a9b7f1ed16.jpg",
+    featuredImgBg: "bg-gradient-to-br from-emerald-950 via-stone-900 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Studio",
+      resolution: "300 DPI Illustration",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Layered", "JPEG High-Res", "TIFF"]
+    },
+    designNotes: "Built on strong chiaroscuro depth separation between mist-washed forest trunks and the armored sword focal plane."
+  },
+  {
+    id: "illustration-storm-galleon-03",
+    title: "Tempest Galleon - Maritime Seascape Painting",
+    client: "Book Cover & Maritime Key Art",
+    category: "Illustrations",
+    tagline: "Dramatic Backlit Tall Ship Breaking Through Ocean Squall",
+    description: "High-drama naval illustration of a three-masted galleon cutting across churning dark waves beneath bruised storm clouds, illuminated by warm lantern-gold horizon glow.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#0f172a", "#1e293b", "#d97706", "#cbd5e1"],
+    fonts: {
+      heading: "Cinzel",
+      body: "Inter"
+    },
+    tools: ["Adobe Photoshop", "Matte Painting", "Atmospheric Lighting"],
+    imageUrl: "/graphics/illustrations/a8a37dc97419cff49d4cbb431f0501be83b53c76.jpg",
+    featuredImgBg: "bg-gradient-to-br from-slate-950 via-amber-950/40 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Wide Gamut",
+      resolution: "300 DPI Key Art",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Master", "CMYK Book Jacket", "PNG"]
+    },
+    designNotes: "Warm-versus-cool complementary rim lighting emphasizes billowing canvas sails and churning bow spray."
+  },
+  {
+    id: "illustration-solar-portrait-04",
+    title: "Amber Halo - Expressive Digital Portrait",
+    client: "Editorial Portrait Commission",
+    category: "Illustrations",
+    tagline: "Painterly Character Portrait with Warm Halo & Teal Sparks",
+    description: "Richly textured digital portrait combining expressive impasto brushwork, crimson cloak folds, a warm golden sun disc, and vibrant cyan ambient flecks.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#b91c1c", "#d97706", "#06b6d4", "#1c1917"],
+    fonts: {
+      heading: "Playfair Display",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Procreate", "Impasto Brush Engine"],
+    imageUrl: "/graphics/illustrations/aae44c22c862d19d210c383672f5d74085c33397.jpg",
+    featuredImgBg: "bg-gradient-to-br from-red-950 via-amber-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Gallery",
+      resolution: "300 DPI Portrait",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD", "TIFF Print", "JPEG"]
+    },
+    designNotes: "Loose organic edge strokes and luminous teal particulate accents balance the focal expression."
+  },
+  {
+    id: "illustration-colossus-clash-05",
+    title: "Citadel Clash - Fantasy Splash Key Art",
+    client: "MOBA / RPG Splash Illustration",
+    category: "Illustrations",
+    tagline: "High-Energy Fantasy Battle Scene with Arcane FX",
+    description: "Dynamic wide-angle game splash illustration showcasing a towering ivory-and-gold stone colossus, armored lance rider, arcane magenta energy bursts, and drifting crimson petals.",
+    aspectRatio: "16:9",
+    dimensions: "3200 x 2133 px",
+    palette: ["#a855f7", "#eab308", "#dc2626", "#27272a"],
+    fonts: {
+      heading: "Syne / Bold",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "3D Blockout", "VFX Overpaint"],
+    imageUrl: "/graphics/illustrations/bfad66bf0c75e9e3d920b5818604a7aa322d2f2f.jpg",
+    featuredImgBg: "bg-gradient-to-br from-purple-950 via-amber-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Game Master",
+      resolution: "4K Splash Art",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Master", "PNG", "JPG Key Art"]
+    },
+    designNotes: "Low-angle dynamic perspective and diagonal lance composition drive the eye directly into the violet spell collision."
+  },
+  {
+    id: "illustration-emerald-skull-temple-06",
+    title: "Verdant Crypt - Neon Emerald Comic Art",
+    client: "Graphic Novel & Poster Edition",
+    category: "Illustrations",
+    tagline: "Stylized Inked Jungle Ruin with Glowing Emerald Canopy",
+    description: "Bold black-inked adventure illustration featuring a lone spear-bearer approaching a monolithic mossy skull shrine crowned with a crimson gemstone inside a luminous green jungle.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#10b981", "#bef264", "#ef4444", "#052e16"],
+    fonts: {
+      heading: "Archivo Black",
+      body: "Jost"
+    },
+    tools: ["Adobe Illustrator", "Photoshop Ink Engine", "Screenprint Colors"],
+    imageUrl: "/graphics/illustrations/bipqlvwyboh2qzpzrscc.png",
+    featuredImgBg: "bg-gradient-to-br from-emerald-950 via-lime-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB & Spot Ink",
+      resolution: "300 DPI Screenprint",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Separations", "PNG", "Print PDF"]
+    },
+    designNotes: "Designed with crisp ink silhouettes and limited emerald-lime cel values contrasted by a singular ruby centerpiece."
+  },
+  {
+    id: "illustration-desert-caravan-07",
+    title: "Golden Horizon - Desert Caravan Narrative Art",
+    client: "Editorial Storybook Illustration",
+    category: "Illustrations",
+    tagline: "Sunlit Oasis Journey with Rich Textile & Atmospheric Detail",
+    description: "Warm narrative illustration depicting a traveler in emerald and terracotta robes leading a saddled camel across sun-drenched dunes past ancient ruins and date palms.",
+    aspectRatio: "16:9",
+    dimensions: "2720 x 1924 px",
+    palette: ["#f59e0b", "#047857", "#b91c1c", "#0284c7"],
+    fonts: {
+      heading: "Playfair Display",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Digital Storytelling", "Color Grading"],
+    imageUrl: "/graphics/illustrations/draw-or-illustrate-anything-professionally-beautifully.jpg",
+    featuredImgBg: "bg-gradient-to-br from-amber-950 via-emerald-950 to-sky-950",
+    specifications: {
+      colorSpace: "CMYK & sRGB",
+      resolution: "300 DPI Editorial",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Layered", "JPEG Print", "PNG"]
+    },
+    designNotes: "Golden-hour backlighting warms the desert haze while teal twilight clouds frame the upper horizon."
+  },
+  {
+    id: "illustration-white-worldtree-08",
+    title: "Silver Canopy - Fantasy Worldbuilding Landscape",
+    client: "RPG Environment Matte Painting",
+    category: "Illustrations",
+    tagline: "Sweeping Valley Vista with Monolithic White Great-Tree",
+    description: "Expansive fantasy environment painting looking past an ancient mossy oak branch toward a colossal silver-white tree, lakeside settlement, and misty alpine peaks.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#65a30d", "#0ea5e9", "#cbd5e1", "#3f3f46"],
+    fonts: {
+      heading: "Cinzel",
+      body: "Inter"
+    },
+    tools: ["Adobe Photoshop", "Environment Matte Painting", "Atmospheric Perspective"],
+    imageUrl: "/graphics/illustrations/fb40f5d3f6434aeb2f3aa1aa0b065e2bf1f81db5.jpg",
+    featuredImgBg: "bg-gradient-to-br from-lime-950 via-sky-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Matte",
+      resolution: "300 DPI Landscape",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Multi-Layer", "PNG", "TIFF"]
+    },
+    designNotes: "Carefully stepped aerial perspective separates foreground silhouettes from sunlit valley ridges and distant peaks."
+  },
+  {
+    id: "illustration-stoic-statesman-09",
+    title: "Imperial Mantle - Classical Stoic Portrait",
+    client: "Historical Editorial Portrait",
+    category: "Illustrations",
+    tagline: "Digital Oil Bust Portrait in White Toga & Imperial Purple",
+    description: "Classical digital oil portrait capturing a bearded Roman philosopher-statesman draped in sculpted white linen and regal purple-and-gold robes against misty atmospheric tones.",
+    aspectRatio: "16:9",
+    dimensions: "2900 x 2000 px",
+    palette: ["#7e22ce", "#eab308", "#f8fafc", "#1e293b"],
+    fonts: {
+      heading: "Cormorant Garamond",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Digital Oil Glazing", "Portrait Lighting"],
+    imageUrl: "/graphics/illustrations/man.jpeg",
+    featuredImgBg: "bg-gradient-to-br from-purple-950 via-slate-900 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Gallery",
+      resolution: "300 DPI Fine Art",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD", "Print PDF", "JPEG"]
+    },
+    designNotes: "Soft painterly mist surrounds sculpted drapery folds and warm chiaroscuro facial modeling."
+  },
+  {
+    id: "illustration-horned-beast-chase-10",
+    title: "Dust & Thunder - Creature Concept Illustration",
+    client: "Dark Fantasy Creature Art",
+    category: "Illustrations",
+    tagline: "Charging Horned Behemoth Amid Storm Clouds & Dust",
+    description: "Visceral action concept painting depicting a massive curled-horn beast thundering across pale scrubland behind a fleeing child beneath towering storm clouds.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#78350f", "#a8a29e", "#dc2626", "#1c1917"],
+    fonts: {
+      heading: "Syne / Bold",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Creature Concepting", "Texture Brushes"],
+    imageUrl: "/graphics/illustrations/rfs0xmtysgsnc35wqsbm.png",
+    featuredImgBg: "bg-gradient-to-br from-stone-900 via-amber-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Studio",
+      resolution: "300 DPI Concept Art",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD", "PNG", "JPG"]
+    },
+    designNotes: "Sweeping dust motion lines and exaggerated horn silhouettes sell massive weight and momentum."
+  },
+  {
+    id: "illustration-late-night-studio-11",
+    title: "Late Shift Studio - Atmospheric Creator Portrait",
+    client: "Studio Editorial Key Art",
+    category: "Illustrations",
+    tagline: "Warm-Cool Dual-Monitor Workspace Digital Painting",
+    description: "Atmospheric digital painting of a creator focused at a dual-display desk bathed in warm mustard-amber key light against deep indigo night studio haze.",
+    aspectRatio: "16:9",
+    dimensions: "2820 x 2000 px",
+    palette: ["#ca8a04", "#0f172a", "#1d4ed8", "#78350f"],
+    fonts: {
+      heading: "Jost",
+      body: "Inter"
+    },
+    tools: ["Adobe Photoshop", "Color Key Study", "Soft Smoke Brushes"],
+    imageUrl: "/graphics/illustrations/StudioArtRev.jpg",
+    featuredImgBg: "bg-gradient-to-br from-amber-950 via-slate-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Display",
+      resolution: "300 DPI Illustration",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD", "JPEG", "PNG"]
+    },
+    designNotes: "Intimate studio mood achieved through complementary amber jacket warmth and slate-blue screen shadow bounce."
+  },
+  {
+    id: "illustration-arcane-doorway-12",
+    title: "Threshold of Violet - Portal Keyframe Art",
+    client: "Sci-Fi / Thriller Keyframe",
+    category: "Illustrations",
+    tagline: "Solitary Figure Entering Swirling Violet Dimensional Gateway",
+    description: "Cinematic interior keyframe of a leather-jacketed protagonist crossing into a blazing violet energy threshold inside a gilded emerald-walled manor hall.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#c084fc", "#064e3b", "#f59e0b", "#09090b"],
+    fonts: {
+      heading: "Syne / Bold",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Keyframe Concepting", "Glow Compositing"],
+    imageUrl: "/graphics/illustrations/vhcqwn8ir3sv7hu5clav.png",
+    featuredImgBg: "bg-gradient-to-br from-purple-950 via-emerald-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Cinema",
+      resolution: "300 DPI Keyframe",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Layered", "PNG", "MP4 Stills"]
+    },
+    designNotes: "Backlit silhouette framing against marble floor reflections and swirling ethereal portal tendrils."
+  },
+  {
+    id: "illustration-corsair-captain-13",
+    title: "Corsair Captain - Expressive Character Painting",
+    client: "Character Art Showcase",
+    category: "Illustrations",
+    tagline: "Bold Textured Brushwork Portrait with Teal & Crimson Backdrop",
+    description: "High-personality painterly pirate captain study featuring weathered tricorn leather, braided hair beads, flintlock detail, and vivid cyan-and-scarlet palette knife strokes.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#0284c7", "#dc2626", "#78350f", "#09090b"],
+    fonts: {
+      heading: "Cinzel",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Procreate", "Oil Impasto Brushes"],
+    imageUrl: "/graphics/illustrations/2afed81bda88936e03f42ee00c5d2f6dbbb0d196.jpg",
+    featuredImgBg: "bg-gradient-to-br from-sky-950 via-red-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Master",
+      resolution: "300 DPI Character Art",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD", "JPEG", "PNG"]
+    },
+    designNotes: "Expressive gaze and gestural impasto background strokes create immediate character attitude."
+  },
+  {
+    id: "illustration-midnight-jazz-14",
+    title: "Midnight Quartet - Noir Jazz Cover Composite",
+    client: "Album & Book Cover Commission",
+    category: "Illustrations",
+    tagline: "Multi-Character Noir Montage in Smoke & Velvet Night",
+    description: "Smoky 1920s jazz club composite painting layering a soulful grand pianist, fedora-clad club patrons, a vintage cabaret singer, and rain-slicked neon city reflections.",
+    aspectRatio: "16:9",
+    dimensions: "3200 x 2400 px",
+    palette: ["#92400e", "#a855f7", "#1e1b4b", "#f5f5f4"],
+    fonts: {
+      heading: "Playfair Display",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Digital Portrait Painting", "Noir Grading"],
+    imageUrl: "/graphics/illustrations/cover1.jpg",
+    featuredImgBg: "bg-gradient-to-br from-amber-950 via-purple-950 to-zinc-950",
+    specifications: {
+      colorSpace: "CMYK Cover Print",
+      resolution: "300 DPI Album / Book",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Cover Master", "CMYK PDF", "PNG"]
+    },
+    designNotes: "Layered foreground-to-background portrait hierarchy unified by drifting cigarette smoke and warm club highlights."
+  },
+  {
+    id: "illustration-frontline-officer-15",
+    title: "Ashes of the Front - Historical Battlefield Keyframe",
+    client: "Historical Drama & Game Concept",
+    category: "Illustrations",
+    tagline: "Cinematic Trench Warfare Keyframe with Smoke & Embers",
+    description: "Detailed historical war keyframe depicting an allied officer standing resolute between burning ruins, barbed-wire trenches, and biplane silhouettes across an ember-lit sky.",
+    aspectRatio: "16:9",
+    dimensions: "2720 x 1920 px",
+    palette: ["#4d7c0f", "#ea580c", "#52525b", "#09090b"],
+    fonts: {
+      heading: "Jost (Bold 800)",
+      body: "Inter"
+    },
+    tools: ["Adobe Photoshop", "Photobash & Overpaint", "Atmospheric FX"],
+    imageUrl: "/graphics/illustrations/draw-or-illustrate-anything-professionally-beautifully.jpeg",
+    featuredImgBg: "bg-gradient-to-br from-orange-950 via-stone-900 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Cinema",
+      resolution: "300 DPI Keyframe",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Layered", "JPEG High-Res", "PNG"]
+    },
+    designNotes: "Sharp uniform tailoring and scorched mud textures contrast against billowing smoke and fiery horizon ruins."
+  },
+  {
+    id: "illustration-sunken-relic-16",
+    title: "Overgrown Sanctuary - Mossy Forest Ruins",
+    client: "Adventure Environment Concept Art",
+    category: "Illustrations",
+    tagline: "Sunlit Woodland Stream Passing an Ancient Stone Idol",
+    description: "Serene fantasy environment painting featuring sunlit forest shafts falling across a mossy stone statue head, abandoned wooden wagon, and quiet woodland stream.",
+    aspectRatio: "16:9",
+    dimensions: "3000 x 2000 px",
+    palette: ["#15803d", "#84cc16", "#78716c", "#052e16"],
+    fonts: {
+      heading: "Cinzel",
+      body: "Jost"
+    },
+    tools: ["Adobe Photoshop", "Environment Painting", "Sunbeam Lighting"],
+    imageUrl: "/graphics/illustrations/port-new.png",
+    featuredImgBg: "bg-gradient-to-br from-green-950 via-emerald-950 to-zinc-950",
+    specifications: {
+      colorSpace: "sRGB Studio",
+      resolution: "300 DPI Concept Art",
+      vectorDpi: "300 DPI",
+      fileFormats: ["PSD Layered", "PNG", "JPG"]
+    },
+    designNotes: "Warm dappled canopy highlights draw focus cleanly across the stream toward the mossy carved relic."
   }
 ];
 
@@ -1985,6 +2385,7 @@ export function GraphicsPortfolio({
 
   const categories = [
     "All",
+    "Illustrations",
     "Logos & Marks",
     "Brand Identity",
     "Social Media Kits",
@@ -1998,6 +2399,9 @@ export function GraphicsPortfolio({
     const cat = (selectedCategory || "").toLowerCase().trim();
     const projCat = (project.category || "").toLowerCase().trim();
 
+    if (cat === "illustrations" || cat === "illustration") {
+      return projCat === "illustrations" || project.title.toLowerCase().includes("illustration");
+    }
     if (cat === "logos & marks" || cat === "logos" || cat === "marks" || cat === "logo") {
       return projCat === "logos & marks" || project.title.toLowerCase().includes("logo");
     }
