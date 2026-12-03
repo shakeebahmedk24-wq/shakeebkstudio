@@ -206,6 +206,42 @@
   animation-play-state: paused;
 }
 
+/* Slow LinkedIn Reviews Dual-Row Marquee */
+@keyframes reviews-marquee-slow {
+  0% { transform: translate3d(0%, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes reviews-marquee-slow-reverse {
+  0% { transform: translate3d(-50%, 0, 0); }
+  100% { transform: translate3d(0%, 0, 0); }
+}
+
+.animate-reviews-marquee-slow {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  animation: reviews-marquee-slow 360s linear infinite;
+}
+
+.animate-reviews-marquee-slow-reverse {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  animation: reviews-marquee-slow-reverse 390s linear infinite;
+}
+
+.animate-reviews-marquee-slow:hover,
+.animate-reviews-marquee-slow-reverse:hover,
+.animate-reviews-marquee-slow[data-paused="true"],
+.animate-reviews-marquee-slow-reverse[data-paused="true"] {
+  animation-play-state: paused !important;
+}
+
 /* Hide scrollbars utility for horizontal pill strips */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
@@ -244,6 +280,10 @@
   }
   .animate-services-marquee {
     animation-duration: 48s;
+  }
+  .animate-reviews-marquee-slow,
+  .animate-reviews-marquee-slow-reverse {
+    animation-play-state: paused !important;
   }
 }
 

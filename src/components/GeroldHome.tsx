@@ -4,6 +4,7 @@ import { WebsitePortfolio } from "./WebsitePortfolio";
 import { GraphicsPortfolio } from "./GraphicsPortfolio";
 import { WebsiteHealthChecker } from "./WebsiteHealthChecker";
 import { AdsServicePage } from "./AdsServicePage";
+import { LinkedInReviews } from "./LinkedInReviews";
 import {
   ArrowLeft,
   ArrowRight,
@@ -1329,7 +1330,10 @@ export function GeroldHome({
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, amount: "some" }}
                       transition={{ duration: 0.35, delay: idx * 0.04, ease: [0.22, 1, 0.36, 1] }}
-                      className="p-4 sm:p-5 rounded-2xl bg-white/[0.04] border border-purple-400/20 hover:border-purple-400/50 transition-colors"
+                      onClick={stat.value === "100+" ? () => scrollToSection("reviews") : undefined}
+                      className={`p-4 sm:p-5 rounded-2xl bg-white/[0.04] border border-purple-400/20 hover:border-purple-400/50 transition-colors ${
+                        stat.value === "100+" ? "cursor-pointer" : ""
+                      }`}
                     >
                       <div
                         className={`font-display text-4xl sm:text-5xl font-black tabular-nums leading-none ${
@@ -2338,6 +2342,11 @@ export function GeroldHome({
               </div>
             </div>
           </section>
+
+          {/* ======================================================== */}
+          {/* 7. VERIFIED LINKEDIN CLIENT REVIEWS (75+ ENDORSEMENTS)   */}
+          {/* ======================================================== */}
+          <LinkedInReviews />
 
           {/* ======================================================== */}
           {/* 8. FAQ ACCORDION (#0D071E)                               */}
