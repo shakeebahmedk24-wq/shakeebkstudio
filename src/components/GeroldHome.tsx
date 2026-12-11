@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { WebsitePortfolio } from "./WebsitePortfolio";
 import { GraphicsPortfolio } from "./GraphicsPortfolio";
+import { AppPortfolio } from "./AppPortfolio";
 import { WebsiteHealthChecker } from "./WebsiteHealthChecker";
 import { AdsServicePage } from "./AdsServicePage";
 import { LinkedInReviews } from "./LinkedInReviews";
@@ -34,8 +35,8 @@ import {
 } from "lucide-react";
 
 interface GeroldHomeProps {
-  initialPortfolioTab?: "all" | "websites" | "graphics";
-  onNavigateToPortfolio?: (type?: "all" | "web" | "graphics") => void;
+  initialPortfolioTab?: "all" | "websites" | "graphics" | "apps";
+  onNavigateToPortfolio?: (type?: "all" | "web" | "graphics" | "apps") => void;
 }
 
 export function GeroldHome({
@@ -43,12 +44,14 @@ export function GeroldHome({
   onNavigateToPortfolio
 }: GeroldHomeProps) {
   const [currentPage, setCurrentPage] = useState<
-    "home" | "websites" | "graphics" | "health-checker" | "ads"
+    "home" | "websites" | "graphics" | "apps" | "health-checker" | "ads"
   >(
     initialPortfolioTab === "websites"
       ? "websites"
       : initialPortfolioTab === "graphics"
       ? "graphics"
+      : initialPortfolioTab === "apps"
+      ? "apps"
       : "home"
   );
   const [fullMenuOpen, setFullMenuOpen] = useState(false);
@@ -182,6 +185,14 @@ export function GeroldHome({
           setCurrentPage("graphics");
           window.scrollTo({ top: 0, behavior: "smooth" });
         } else if (
+          hash === "#apps-page" ||
+          hash === "#apps" ||
+          hash === "#app-portfolio" ||
+          hash === "#mobile-apps"
+        ) {
+          setCurrentPage("apps");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        } else if (
           hash === "#health-checker" ||
           hash === "#health-check" ||
           hash === "#health-checker-page"
@@ -215,14 +226,14 @@ export function GeroldHome({
   }, []);
 
   const navigateToPage = (
-    page: "home" | "websites" | "graphics" | "health-checker" | "ads",
+    page: "home" | "websites" | "graphics" | "apps" | "health-checker" | "ads",
     targetSectionId?: string
   ) => {
     setCurrentPage(page);
     setFullMenuOpen(false);
     setOpenDesktopDropdown(null);
-    if (onNavigateToPortfolio && (page === "websites" || page === "graphics")) {
-      onNavigateToPortfolio(page === "websites" ? "web" : "graphics");
+    if (onNavigateToPortfolio && (page === "websites" || page === "graphics" || page === "apps")) {
+      onNavigateToPortfolio(page === "websites" ? "web" : page);
     }
 
     if (page === "home") {
@@ -256,6 +267,11 @@ export function GeroldHome({
       else window.scrollTo({ top: 0, behavior: "smooth" });
     } else if (page === "graphics") {
       window.location.hash = "graphics-page";
+      const lenis = (window as any).__lenis;
+      if (lenis && typeof lenis.scrollTo === "function") lenis.scrollTo(0, { immediate: true });
+      else window.scrollTo({ top: 0, behavior: "smooth" });
+    } else if (page === "apps") {
+      window.location.hash = "apps-page";
       const lenis = (window as any).__lenis;
       if (lenis && typeof lenis.scrollTo === "function") lenis.scrollTo(0, { immediate: true });
       else window.scrollTo({ top: 0, behavior: "smooth" });
@@ -703,6 +719,7 @@ export function GeroldHome({
                   className={`h-10 xl:h-[42px] px-4 xl:px-5 rounded-full font-normal transition-colors cursor-pointer whitespace-nowrap inline-flex items-center gap-1.5 ${
                     openDesktopDropdown === "portfolio" ||
                     currentPage === "websites" ||
+                    currentPage === "apps" ||
                     currentPage === "graphics"
                       ? "bg-[#6d28d9] text-white shadow-sm"
                       : "text-[#120a22] hover:bg-[#ede9fe] hover:text-[#5b21b6]"
@@ -713,7 +730,9 @@ export function GeroldHome({
                     className={`w-4 h-4 transition-transform duration-200 ${
                       openDesktopDropdown === "portfolio"
                         ? "rotate-180 text-white"
-                        : currentPage === "websites" || currentPage === "graphics"
+                        : currentPage === "websites" ||
+                          currentPage === "apps" ||
+                          currentPage === "graphics"
                         ? "text-white"
                         : ""
                     }`}
@@ -727,7 +746,7 @@ export function GeroldHome({
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 6, scale: 0.97 }}
                       transition={{ duration: 0.18, ease: "easeOut" }}
-                      className="absolute left-0 top-full pt-3 w-[265px] z-50"
+                      className="absolute left-0 top-full pt-3 w-[280px] z-50"
                     >
                       <div className="bg-white rounded-[20px] shadow-[0_22px_55px_rgba(7,3,14,0.34)] border border-black/5 px-5 py-3.5 text-left">
                         <button
@@ -745,7 +764,24 @@ export function GeroldHome({
                                 : "w-0 mr-0 opacity-0 -translate-x-1.5 group-hover/item:w-3.5 group-hover/item:mr-2 group-hover/item:opacity-100 group-hover/item:translate-x-0"
                             }`}
                           />
-                          <span>Websites Portfolio (15+)</span>
+                          <span>Websites Portfolio (27+)</span>
+                        </button>
+                        <button
+                          onClick={() => navigateToPage("apps")}
+                          className={`w-full py-2.5 text-[14px] font-normal flex items-center transition-colors duration-200 group/item cursor-pointer text-left ${
+                            currentPage === "apps"
+                              ? "text-[#6d28d9]"
+                              : "text-[#120a22] hover:text-[#6d28d9]"
+                          }`}
+                        >
+                          <CornerDownRight
+                            className={`h-3.5 shrink-0 text-[#6d28d9] transition-all duration-200 ease-out ${
+                              currentPage === "apps"
+                                ? "w-3.5 mr-2 opacity-100 translate-x-0"
+                                : "w-0 mr-0 opacity-0 -translate-x-1.5 group-hover/item:w-3.5 group-hover/item:mr-2 group-hover/item:opacity-100 group-hover/item:translate-x-0"
+                            }`}
+                          />
+                          <span>App Development (22+)</span>
                         </button>
                         <button
                           onClick={() => navigateToPage("graphics")}
@@ -762,7 +798,7 @@ export function GeroldHome({
                                 : "w-0 mr-0 opacity-0 -translate-x-1.5 group-hover/item:w-3.5 group-hover/item:mr-2 group-hover/item:opacity-100 group-hover/item:translate-x-0"
                             }`}
                           />
-                          <span>Graphic Design (40+)</span>
+                          <span>Graphic Design (78+)</span>
                         </button>
                         <a
                           href="/Shakeeb-Ahmed-Khan-CV.pdf"
@@ -1062,7 +1098,20 @@ export function GeroldHome({
                               : "w-0 mr-0 opacity-0 group-hover/sub:w-4 group-hover/sub:mr-2 group-hover/sub:opacity-100"
                           }`}
                         />
-                        <span>Websites Portfolio (15+)</span>
+                        <span>Websites Portfolio (27+)</span>
+                      </button>
+                      <button
+                        onClick={() => navigateToPage("apps")}
+                        className="group/sub flex items-center text-base sm:text-xl font-normal text-purple-100 hover:text-white transition-colors cursor-pointer text-left"
+                      >
+                        <CornerDownRight
+                          className={`h-4 shrink-0 text-[#e9d5ff] transition-all duration-200 ease-out ${
+                            currentPage === "apps"
+                              ? "w-4 mr-2 opacity-100"
+                              : "w-0 mr-0 opacity-0 group-hover/sub:w-4 group-hover/sub:mr-2 group-hover/sub:opacity-100"
+                          }`}
+                        />
+                        <span>App Development Portfolio (22+)</span>
                       </button>
                       <button
                         onClick={() => navigateToPage("graphics")}
@@ -1075,7 +1124,7 @@ export function GeroldHome({
                               : "w-0 mr-0 opacity-0 group-hover/sub:w-4 group-hover/sub:mr-2 group-hover/sub:opacity-100"
                           }`}
                         />
-                        <span>Graphic Design Portfolio (40+)</span>
+                        <span>Graphic Design Portfolio (78+)</span>
                       </button>
                     </motion.div>
                   )}
@@ -1578,6 +1627,20 @@ export function GeroldHome({
             <GraphicsPortfolio
               isHomePage={true}
               onShowMore={() => navigateToPage("graphics")}
+            />
+          </div>
+
+          {/* ======================================================== */}
+          {/* 5A. MOBILE & APP DEVELOPMENT PORTFOLIO (#0D071E)         */}
+          {/* ======================================================== */}
+          <div
+            id="app-portfolio"
+            className="mt-8 sm:mt-12 mx-2 sm:mx-4 lg:mx-6 bg-[#0D071E] border border-purple-800/40 rounded-[2rem] sm:rounded-[3rem] scroll-mt-20"
+          >
+            <AppPortfolio
+              isHomePage={true}
+              onShowMore={() => navigateToPage("apps")}
+              onRequestBuild={openHireWithService}
             />
           </div>
 
@@ -2527,13 +2590,22 @@ export function GeroldHome({
                 <span>← Back to Home</span>
               </button>
 
-              <button
-                onClick={() => navigateToPage("graphics")}
-                className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shadow-lg"
-              >
-                <span>Switch to Graphic Design (40+)</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </button>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <button
+                  onClick={() => navigateToPage("apps")}
+                  className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#180e2f] hover:bg-purple-900/60 border border-purple-600/40 text-white text-xs font-bold tracking-wide transition-colors cursor-pointer"
+                >
+                  <span>App Development (22+)</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+                <button
+                  onClick={() => navigateToPage("graphics")}
+                  className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shadow-lg"
+                >
+                  <span>Graphic Design (78+)</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
             </div>
           </div>
 
@@ -2547,13 +2619,22 @@ export function GeroldHome({
               >
                 ← Return to Home
               </button>
-              <button
-                onClick={() => navigateToPage("graphics")}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold cursor-pointer"
-              >
-                <span>Explore Graphic Design Portfolio (40+ Designs)</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  onClick={() => navigateToPage("apps")}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#180e2f] hover:bg-purple-900/60 border border-purple-700/50 text-white text-xs font-bold cursor-pointer"
+                >
+                  <span>Explore App Portfolio (22+ Apps)</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <button
+                  onClick={() => navigateToPage("graphics")}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold cursor-pointer"
+                >
+                  <span>Explore Graphic Design (78+ Designs)</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
             </div>
           </div>
         </main>
@@ -2578,13 +2659,22 @@ export function GeroldHome({
                   <span>← Back to Home</span>
                 </button>
 
-                <button
-                  onClick={() => navigateToPage("websites")}
-                  className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shadow-lg"
-                >
-                  <span>Switch to Websites Portfolio (15+)</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </button>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <button
+                    onClick={() => navigateToPage("apps")}
+                    className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#120a22]/75 hover:bg-[#180e2f] border border-purple-300/30 text-white text-xs font-bold tracking-wide transition-colors cursor-pointer"
+                  >
+                    <span>App Development (22+)</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                  <button
+                    onClick={() => navigateToPage("websites")}
+                    className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shadow-lg"
+                  >
+                    <span>Websites Portfolio (27+)</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
               </div>
 
               {/* Hero Grid Content */}
@@ -2659,7 +2749,7 @@ export function GeroldHome({
                       ))}
                     </div>
                     <div className="mt-5 pt-4 border-t border-purple-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] font-mono font-bold text-[#120a22]">
-                      <span>40+ SPECIMENS</span>
+                      <span>78+ SPECIMENS</span>
                       <span aria-hidden="true" className="text-purple-400">·</span>
                       <span>300 DPI PRINT &amp; VECTOR</span>
                     </div>
@@ -2679,13 +2769,173 @@ export function GeroldHome({
               >
                 ← Return to Home
               </button>
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  onClick={() => navigateToPage("apps")}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#180e2f] hover:bg-purple-900/60 border border-purple-700/50 text-white text-xs font-bold cursor-pointer"
+                >
+                  <span>Explore App Portfolio (22+ Apps)</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <button
+                  onClick={() => navigateToPage("websites")}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold cursor-pointer"
+                >
+                  <span>Explore Websites Portfolio (27+ Sites)</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </main>
+      )}
+
+      {/* ======================================================== */}
+      {/* DEDICATED PAGE: APP DEVELOPMENT PORTFOLIO                */}
+      {/* ======================================================== */}
+      {currentPage === "apps" && (
+        <main className="min-h-[85vh] overflow-x-clip">
+          {/* ======================================================== */}
+          {/* APP PORTFOLIO HERO (#2C1156 Architectural Grid)          */}
+          {/* ======================================================== */}
+          <section className="bg-work-hero-grid text-white pt-24 sm:pt-28 pb-16 sm:pb-24 relative overflow-x-clip border-b border-purple-400/20">
+            <div className="max-w-[1480px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-10 sm:space-y-12">
+              {/* Subpage Quick Controls */}
+              <div className="flex flex-wrap items-center justify-between gap-4">
+                <button
+                  onClick={() => navigateToPage("home")}
+                  className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#120a22]/75 hover:bg-[#180e2f] border border-purple-300/30 text-white text-xs font-bold tracking-wide transition-colors cursor-pointer"
+                >
+                  <span>← Back to Home</span>
+                </button>
+
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <button
+                    onClick={() => navigateToPage("websites")}
+                    className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#120a22]/75 hover:bg-[#180e2f] border border-purple-300/30 text-white text-xs font-bold tracking-wide transition-colors cursor-pointer"
+                  >
+                    <span>Websites Portfolio (27+)</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                  <button
+                    onClick={() => navigateToPage("graphics")}
+                    className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shadow-lg"
+                  >
+                    <span>Graphic Design (78+)</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              </div>
+
+              {/* Hero Grid Content */}
+              <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center text-left">
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
+                  className="lg:col-span-7 space-y-6"
+                >
+                  <span className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-[#e9d5ff] block">
+                    PORTFOLIO · IOS, ANDROID &amp; CROSS-PLATFORM
+                  </span>
+
+                  <div className="inline-block relative">
+                    <h1 className="font-display text-6xl sm:text-[108px] lg:text-[134px] font-black uppercase tracking-tight leading-[0.86] text-white">
+                      APP WORK
+                    </h1>
+                    <svg
+                      viewBox="0 0 360 22"
+                      fill="none"
+                      className="w-[58%] ml-auto mt-2 text-[#e9d5ff]"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M4 16C110 4 245 4 356 13"
+                        stroke="currentColor"
+                        strokeWidth="6"
+                        strokeLinecap="round"
+                      />
+                    </svg>
+                  </div>
+
+                  <p className="text-base sm:text-lg text-purple-100/90 max-w-xl leading-relaxed">
+                    End-to-end mobile products crafted with React Native, Flutter, SwiftUI, Kotlin, BLE hardware sync, and AI — built for 60fps gestures, offline speed, and App Store growth.
+                  </p>
+                </motion.div>
+
+                {/* Right Column: Subtle Big Vector Arrow + Tilted White Proof Card */}
+                <div className="lg:col-span-5 relative flex items-center justify-center lg:justify-end py-4">
+                  <svg
+                    viewBox="0 0 240 240"
+                    fill="none"
+                    aria-hidden="true"
+                    className="hidden sm:block absolute -top-6 right-0 w-64 h-64 text-white/[0.08] pointer-events-none select-none"
+                  >
+                    <path
+                      d="M44 196L196 44M196 44H74M196 44V166"
+                      stroke="currentColor"
+                      strokeWidth="28"
+                      strokeLinecap="square"
+                    />
+                  </svg>
+
+                  <motion.div
+                    initial={{ opacity: 0, y: 20, rotate: 6, scale: 0.94 }}
+                    animate={{ opacity: 1, y: 0, rotate: 2, scale: 1 }}
+                    whileHover={{ rotate: 0, y: -4 }}
+                    transition={{ type: "spring", stiffness: 240, damping: 18 }}
+                    className="relative z-10 w-full max-w-[330px] bg-white text-[#120a22] rounded-3xl p-7 sm:p-8 shadow-[0_28px_70px_rgba(7,3,14,0.55)]"
+                  >
+                    <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-zinc-500 block">
+                      PRODUCTION MOBILE BUILDS
+                    </span>
+                    <div className="font-display text-6xl sm:text-7xl font-black text-[#6d28d9] leading-none mt-2 tabular-nums">
+                      22+
+                    </div>
+                    <div className="flex items-center gap-1 text-amber-400 mt-3">
+                      {[...Array(5)].map((_, s) => (
+                        <Star key={s} className="w-4 h-4 fill-current" />
+                      ))}
+                    </div>
+                    <div className="mt-5 pt-4 border-t border-purple-100 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11px] font-mono font-bold text-[#120a22]">
+                      <span>APPS SHIPPED</span>
+                      <span aria-hidden="true" className="text-purple-400">·</span>
+                      <span>iOS &amp; ANDROID</span>
+                      <span aria-hidden="true" className="text-purple-400">·</span>
+                      <span>AI &amp; IOT</span>
+                    </div>
+                  </motion.div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <AppPortfolio isHomePage={false} onRequestBuild={openHireWithService} />
+
+          <div className="max-w-[1480px] mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+            <div className="mt-16 pt-10 border-t border-purple-900/40 flex flex-col sm:flex-row items-center justify-between gap-4">
               <button
-                onClick={() => navigateToPage("websites")}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold cursor-pointer"
+                onClick={() => navigateToPage("home")}
+                className="px-6 py-3 rounded-full bg-[#120a22] border border-purple-800/50 text-white text-xs font-bold cursor-pointer"
               >
-                <span>Explore Websites Portfolio (15+ Sites)</span>
-                <ArrowRight className="w-4 h-4" />
+                ← Return to Home
               </button>
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  onClick={() => navigateToPage("websites")}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#180e2f] hover:bg-purple-900/60 border border-purple-700/50 text-white text-xs font-bold cursor-pointer"
+                >
+                  <span>Explore Websites Portfolio (27+ Sites)</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <button
+                  onClick={() => navigateToPage("graphics")}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#8750f7] to-purple-600 hover:from-purple-500 hover:to-[#8750f7] text-white text-xs font-bold cursor-pointer"
+                >
+                  <span>Explore Graphic Design (78+ Designs)</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
             </div>
           </div>
         </main>
